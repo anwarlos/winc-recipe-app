@@ -7,7 +7,7 @@ export const RecipeListPage = ({ onSelect }) => {
     const [searchTerm, setSearchTerm] = useState('');
 
     const recipes = data.hits.map((hit) => hit.recipe);
-    const search = searchTerm.toLowerCase();
+    const search = searchTerm.trim().toLowerCase();
 
     const matchingRecipes = recipes.filter(
         (recipe) =>

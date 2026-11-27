@@ -11,7 +11,13 @@ export const RecipeCard = ({ recipe, onSelect }) => {
             role="button"
             tabIndex={0}
             onClick={() => onSelect(recipe)}
-            onKeyDown={(event) => event.key === 'Enter' && onSelect(recipe)}
+            onKeyDown={(event) => {
+                // Enter and Space open the recipe, just like a real button
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    onSelect(recipe);
+                }
+            }}
             _hover={{ shadow: 'lg' }}
         >
             <Image src={recipe.image} alt={recipe.label} h="200px" objectFit="cover" />
