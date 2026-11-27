@@ -13,5 +13,4 @@ npm run dev
 
 ## AI usage
 
-- Official Winc starter: the project setup, `src/main.jsx`, `src/components/ui/` and `src/utils/data.js`.
-- Written with an AI assistant (Claude Code): `src/App.jsx`, `src/components/ColorModeSwitch.jsx`, `src/components/RecipeCard.jsx`, `src/pages/RecipeListPage.jsx` and `src/pages/RecipePage.jsx`. The AI also changed the starter's `eslint.config.js` (ignore `dist`, detect the React version) and the page title, and tested the app in the browser.
+Built with help from an AI assistant (Claude). How and where AI was used is reported in the Winc Project Submission Form.
